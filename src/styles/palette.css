@@ -1,0 +1,44 @@
+@theme {
+  --color-added-tint: oklch(0.977 0.018 155);
+  --color-added-line: oklch(0.915 0.04 155);
+  --color-added-wash: oklch(0.93 0.055 155);
+  --color-added-ink: oklch(0.4 0.08 155);
+
+  --color-removed-tint: oklch(0.977 0.014 18);
+  --color-removed-line: oklch(0.92 0.035 18);
+  --color-removed-wash: oklch(0.93 0.045 18);
+  --color-removed-ink: oklch(0.44 0.11 18);
+
+  --color-moved-tint: oklch(0.977 0.014 290);
+  --color-moved-line: oklch(0.915 0.035 290);
+  --color-moved-wash: oklch(0.93 0.045 290);
+  --color-moved-ink: oklch(0.42 0.11 290);
+
+  --color-edited-wash: oklch(0.945 0.05 85);
+  --color-edited-ink: oklch(0.44 0.08 70);
+
+  --animate-rise: rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-pop: pop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pop {
+    from {
+      opacity: 0.3;
+      scale: 0.5;
+    }
+    to {
+      opacity: 1;
+      scale: 1;
+    }
+  }
+}

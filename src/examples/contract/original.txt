@@ -1,0 +1,95 @@
+This Master Services Agreement is made on 3 March 2025 between Harbour Analytics Ltd (the "Supplier") and Marlow Retail Group plc (the "Customer").
+
+# Definitions
+
+"Agreement" means this document together with its schedules and any Statement of Work made under it.
+
+"Business Day" means a day other than a Saturday, a Sunday or a public holiday in England.
+
+"Services" means the data analysis, reporting and advisory services described in a Statement of Work.
+
+"Statement of Work" means a document signed by both parties that describes the Services to be supplied, the timetable and the fees.
+
+# Services
+
+The Supplier shall supply the Services to the Customer with reasonable skill and care and in line with each Statement of Work.
+
+The Supplier shall use suitably qualified staff and shall tell the Customer promptly if it expects a delay.
+
+# Term
+
+This Agreement starts on the date above and continues for an initial term of two years. It then renews for successive periods of one year unless either party gives notice not to renew at least ninety days before the end of the current period.
+
+# Fees
+
+The Customer shall pay the fees set out in each Statement of Work. Fees are fixed for the initial term and may be reviewed once a year after that.
+
+# Payment Terms
+
+The Supplier shall invoice the Customer monthly in arrears. Each invoice is due thirty days after the date of the invoice.
+
+If the Customer does not pay an undisputed invoice on time, the Supplier may charge interest on the overdue amount at four percent a year above the base rate of the Bank of England.
+
+# Taxes
+
+All fees are stated without value added tax, which the Customer shall pay in addition at the rate that applies at the time.
+
+# Confidentiality
+
+Each party shall keep the other party's confidential information secret and shall use it only to perform this Agreement.
+
+This obligation continues for three years after this Agreement ends. It does not apply to information that is public, that the receiving party already knew, or that the law requires to be disclosed.
+
+# Intellectual Property
+
+The Customer keeps all rights in the data it gives to the Supplier. The Supplier keeps all rights in its methods, software and tools.
+
+The Supplier grants the Customer a non-exclusive licence to use the reports produced under this Agreement for its internal business purposes.
+
+# Data Protection
+
+Each party shall comply with the data protection laws that apply to it. Where the Supplier handles personal data for the Customer, it shall do so only on the Customer's written instructions.
+
+The Supplier shall keep personal data secure and shall tell the Customer without undue delay if it becomes aware of a personal data breach.
+
+# Warranties
+
+Each party warrants that it has the power to enter into this Agreement and to perform its obligations under it.
+
+The Supplier does not warrant that the Services will be free of errors, but it shall correct any error it is told about within a reasonable time.
+
+# Limitation of Liability
+
+Neither party limits its liability for death or personal injury caused by negligence, for fraud, or for anything else that cannot be limited by law.
+
+Subject to that, each party's total liability under this Agreement in any year is limited to the fees paid in the twelve months before the claim arose.
+
+Neither party is liable for loss of profit, loss of business or any indirect or consequential loss.
+
+# Indemnification
+
+The Supplier shall indemnify the Customer against any claim that the Customer's use of the Services in line with this Agreement infringes the intellectual property rights of a third party.
+
+The Customer shall tell the Supplier promptly about any such claim and shall let the Supplier conduct the defence.
+
+# Termination
+
+Either party may end this Agreement at once by written notice if the other party commits a material breach and does not put it right within thirty days of being asked to do so.
+
+Either party may also end this Agreement if the other becomes insolvent or stops carrying on business.
+
+# Force Majeure
+
+Neither party is in breach of this Agreement for a delay or failure caused by an event beyond its reasonable control, provided it tells the other party promptly and takes reasonable steps to limit the effect.
+
+# Governing Law
+
+This Agreement is governed by the law of England and Wales. The courts of London have exclusive jurisdiction over any dispute arising from it.
+
+# Notices
+
+A notice under this Agreement must be in writing and sent by post or by email to the address the other party has given for that purpose. A notice sent by email is treated as received on the next Business Day.
+
+# Entire Agreement
+
+This Agreement is the whole agreement between the parties about its subject and replaces any earlier agreement, arrangement or understanding between them.

@@ -1,0 +1,41 @@
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    @apply font-sans;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  @media screen {
+    html {
+      scrollbar-gutter: stable;
+    }
+  }
+
+  del::before,
+  ins::before {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  del::before {
+    content: " removed: ";
+  }
+
+  ins::before {
+    content: " added: ";
+  }
+}
